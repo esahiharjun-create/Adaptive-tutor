@@ -10,7 +10,7 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open https://eloquent-syrniki-bd95f1.netlify.app/
 
 Optional LLM features (rephrased explanations, hints, challenge replies):
 
